@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Victorious Framework logo" width="900" />
+<img src="assets/neon_victorious_hooded_mascot_banner.png" alt="Victorious Framework — neon hooded mascot" width="100%" />
 
 <p>
   <a href="https://victorious-framework.pages.dev"><img src="https://img.shields.io/badge/Victorious_Framework-Website-00E5FF?style=for-the-badge&labelColor=0B0F1A&color=00E5FF" alt="Victorious Framework website" /></a>
