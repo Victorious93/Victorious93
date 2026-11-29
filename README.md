@@ -1,16 +1,12 @@
 <div align="center">
 
-<img src="assets/neon_victorious_hooded_mascot_banner.png" alt="Victorious Framework — neon hooded mascot" width="100%" />
+<img src="assets/victorious-banner.png" alt="Victorious — neon hooded mascot banner" width="100%" />
 
 <p>
   <a href="https://victorious-framework.pages.dev"><img src="https://img.shields.io/badge/Victorious_Framework-Website-00E5FF?style=for-the-badge&labelColor=0B0F1A&color=00E5FF" alt="Victorious Framework website" /></a>
   <a href="https://victorious-designs.pages.dev"><img src="https://img.shields.io/badge/Victorious_Designs-Website-FF2BD6?style=for-the-badge&labelColor=0B0F1A&color=FF2BD6" alt="Victorious Designs website" /></a>
   <a href="https://www.instagram.com/sudo.victorious00"><img src="https://img.shields.io/badge/Instagram-@sudo.victorious00-00E5FF?style=for-the-badge&logo=instagram&logoColor=00E5FF&labelColor=0B0F1A&color=00E5FF" alt="Instagram @sudo.victorious00" /></a>
 </p>
-
-<br />
-
-<img src="assets/banner.png" alt="VICTORIOUS93 — Victorious Framework: Android tooling, rooting and flashing, AI agents, Linux installers" width="100%" />
 
 <br />
 
