@@ -91,6 +91,22 @@ Grouped by how each app connects to the hub. Package IDs come from each projectâ
 | | [**DreamOS-Victorious**](https://github.com/Victorious93/DreamOS-Victorious) | n/a | Phase 1 ROM source integration foundation |
 | | VictoriousOS *(private)* | n/a | AI-first Android ROM (prototype: not built or flashed yet) |
 
+#### VictorSuite companions (optional)
+
+Seven optional Termux companion apps owned by [VictorSuite](https://github.com/Victorious93/VictorSuite). **None of them is required.** Details: [VictorSuite companion ecosystem](https://github.com/Victorious93/VictorSuite/blob/main/docs/COMPANION_ECOSYSTEM.md).
+
+| | Companion | Package | Purpose |
+|:-:|:--|:--|:--|
+| | [**VictorX11**](https://github.com/Victorious93/VictorX11) | `com.termux.x11` | X server add-on for desktop sessions |
+| | [**VictorGUI**](https://github.com/Victorious93/VictorGUI) | `com.termux.gui` | Native Android GUI components from CLI apps |
+| | [**VictorFloat**](https://github.com/Victorious93/VictorFloat) | `com.termux.window` | Floating terminal window |
+| | [**VictorWidget**](https://github.com/Victorious93/VictorWidget) | `com.termux.widget` | Home-screen shortcuts to scripts *(also built into VictorSuite)* |
+| | [**VictorBoot**](https://github.com/Victorious93/VictorBoot) | `com.termux.boot` | Runs scripts at boot *(also built into VictorSuite)* |
+| | [**VictorStyling**](https://github.com/Victorious93/VictorStyling) | `com.termux.styling` | Terminal font and colour themes *(also built into VictorSuite)* |
+| | [**VictorAPI**](https://github.com/Victorious93/VictorAPI) | `com.termux.api` | Device APIs for command-line programs *(also built into VictorSuite)* |
+
+All seven are public forks with no GitHub Release yet, and none is device-tested.
+
 ### Social / Marketplace
 
 | | App | Package | Purpose |
