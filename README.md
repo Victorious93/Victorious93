@@ -24,7 +24,7 @@
 
 ## ⚡ About
 
-I'm Don, and I build the **Victorious Framework**: Android, Linux, and security tools that ship as separate apps and connect to one hub.
+I'm Victorious, and I build the **Victorious Framework**: Android, Linux, and security tools that ship as separate apps and connect to one hub.
 
 | | Focus | What it covers |
 |:-:|:--|:--|
@@ -124,7 +124,7 @@ All seven are public forks with no GitHub Release yet, and none is device-tested
 
 ## 🧰 More apps & tools
 
-Projects by Don that are not (yet) wired into the fleet connection model above.
+Projects by Victorious that are not (yet) wired into the fleet connection model above.
 
 | | Project | What it is |
 |:--:|:--|:--|
